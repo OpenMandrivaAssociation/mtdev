@@ -6,10 +6,10 @@
 Summary:	Kernel multi-touch transformation library
 Name:		mtdev
 Version:	1.1.7
-Release:	2
+Release:	3
 License:	MIT
 Group:		System/Libraries
-Url:		https://edge.launchpad.net/mtdev
+Url:		https://bitmath.se/org/code/mtdev/
 Source0:	https://launchpad.net/mtdev/trunk/%{version}/+download/%{name}-%{version}.tar.gz
  
 BuildRequires:	autoconf
